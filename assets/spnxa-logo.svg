@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+    <style>
+        .logo-text { font: bold 60px 'Arial Black', sans-serif; }
+        .tech-circle { fill: none; stroke-width: 8; }
+    </style>
+    <circle class="tech-circle" cx="100" cy="100" r="90" stroke="#ffd700"/>
+    <text class="logo-text" x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="#ffd700">
+        SPNXA
+    </text>
+</svg>

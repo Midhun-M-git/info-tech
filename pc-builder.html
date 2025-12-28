@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PC Builder - SMART INFO TECH</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="bat-overlay"></div>
+    <header>
+        <div class="logo-container">
+            <div class="shop-name">
+                <h1>SMART</h1>
+                <h2 class="info-tech">INFO TECH</h2>
+            </div>
+            <div class="powered-by">
+                <img src="assets/spnxa-logo.svg" alt="SPNXA Logo" class="spnxa-logo">
+                <span>Powered by SPNXA</span>
+            </div>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="pc-builder.html" class="active">PC Builder</a></li>
+                <li><a href="desktop.html">Desktop</a></li>
+                <li><a href="laptop.html">Laptop</a></li>
+                <li><a href="cctv.html">CCTV</a></li>
+                <li><a href="network.html">Network</a></li>
+                <li><a href="peripherals.html">Peripherals</a></li>
+                <li><a href="service.html">Service</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="pc-builder-container">
+        <h2>Custom PC Builder</h2>
+        
+        <div class="component-sections">
+            <!-- Processor Section -->
+            <div class="component-section" data-component="processor">
+                <div class="component-header">
+                    <h3>Processor (CPU)</h3>
+                    <span class="selected-item" id="processor-selected">Select a Processor</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="component-list" id="processor-list">
+                    <div class="component-search">
+                        <input type="text" placeholder="Search processors...">
+                    </div>
+                    <div class="component-items" id="processor-items">
+                        <!-- Items will be populated by JavaScript -->
+                    </div>
+                    <button class="validate-btn">Validate Selection</button>
+                </div>
+            </div>
+
+            <!-- Motherboard Section -->
+            <div class="component-section" data-component="motherboard">
+                <div class="component-header">
+                    <h3>Motherboard</h3>
+                    <span class="selected-item" id="motherboard-selected">Select a Motherboard</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="component-list" id="motherboard-list">
+                    <div class="component-search">
+                        <input type="text" placeholder="Search motherboards...">
+                    </div>
+                    <div class="component-items" id="motherboard-items">
+                        <!-- Items will be populated by JavaScript -->
+                    </div>
+                    <button class="validate-btn">Validate Selection</button>
+                </div>
+            </div>
+
+            <!-- Graphics Card Section -->
+            <div class="component-section" data-component="gpu">
+                <div class="component-header">
+                    <h3>Graphics Card</h3>
+                    <span class="selected-item" id="gpu-selected">Select a Graphics Card</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="component-list" id="gpu-list">
+                    <div class="component-search">
+                        <input type="text" placeholder="Search graphics cards...">
+                    </div>
+                    <div class="component-items" id="gpu-items">
+                        <!-- Items will be populated by JavaScript -->
+                    </div>
+                    <button class="validate-btn">Validate Selection</button>
+                </div>
+            </div>
+
+            <!-- RAM Section -->
+            <div class="component-section" data-component="ram">
+                <div class="component-header">
+                    <h3>RAM</h3>
+                    <span class="selected-item" id="ram-selected">Select RAM</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="component-list" id="ram-list">
+                    <div class="component-search">
+                        <input type="text" placeholder="Search RAM...">
+                    </div>
+                    <div class="component-items" id="ram-items">
+                        <!-- Items will be populated by JavaScript -->
+                    </div>
+                    <button class="validate-btn">Validate Selection</button>
+                </div>
+            </div>
+
+            <!-- Storage Section -->
+            <div class="component-section" data-component="storage">
+                <div class="component-header">
+                    <h3>Storage</h3>
+                    <span class="selected-item" id="storage-selected">Select Storage</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="component-list" id="storage-list">
+                    <div class="component-search">
+                        <input type="text" placeholder="Search storage...">
+                    </div>
+                    <div class="component-items" id="storage-items">
+                        <!-- Items will be populated by JavaScript -->
+                    </div>
+                    <button class="validate-btn">Validate Selection</button>
+                </div>
+            </div>
+
+            <!-- Case Section -->
+            <div class="component-section" data-component="case">
+                <div class="component-header">
+                    <h3>Case</h3>
+                    <span class="selected-item" id="case-selected">Select a Case</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="component-list" id="case-list">
+                    <div class="component-search">
+                        <input type="text" placeholder="Search cases...">
+                    </div>
+                    <div class="component-items" id="case-items">
+                        <!-- Items will be populated by JavaScript -->
+                    </div>
+                    <button class="validate-btn">Validate Selection</button>
+                </div>
+            </div>
+
+            <!-- Power Supply Section -->
+            <div class="component-section" data-component="psu">
+                <div class="component-header">
+                    <h3>Power Supply</h3>
+                    <span class="selected-item" id="psu-selected">Select a Power Supply</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="component-list" id="psu-list">
+                    <div class="component-search">
+                        <input type="text" placeholder="Search power supplies...">
+                    </div>
+                    <div class="component-items" id="psu-items">
+                        <!-- Items will be populated by JavaScript -->
+                    </div>
+                    <button class="validate-btn">Validate Selection</button>
+                </div>
+            </div>
+
+            <!-- Cooling Section -->
+            <div class="component-section" data-component="cooling">
+                <div class="component-header">
+                    <h3>CPU Cooling</h3>
+                    <span class="selected-item" id="cooling-selected">Select CPU Cooling</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="component-list" id="cooling-list">
+                    <div class="component-search">
+                        <input type="text" placeholder="Search cooling solutions...">
+                    </div>
+                    <div class="component-items" id="cooling-items">
+                        <!-- Items will be populated by JavaScript -->
+                    </div>
+                    <button class="validate-btn">Validate Selection</button>
+                </div>
+            </div>
+
+            <!-- Peripherals Section -->
+            <div class="component-section" data-component="peripherals">
+                <div class="component-header">
+                    <h3>Peripherals</h3>
+                    <span class="selected-item" id="peripherals-selected">Select Peripherals</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="component-list" id="peripherals-list">
+                    <div class="component-search">
+                        <input type="text" placeholder="Search peripherals...">
+                    </div>
+                    <div class="component-items" id="peripherals-items">
+                        <!-- Items will be populated by JavaScript -->
+                    </div>
+                    <button class="validate-btn">Validate Selection</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Build Summary -->
+        <div class="build-summary">
+            <h3>Build Summary</h3>
+            <div class="total-price">
+                <span>Total Price:</span>
+                <span id="total-price">₹0</span>
+            </div>
+            <div class="compatibility-warnings" id="compatibility-warnings">
+                <!-- Warnings will be populated by JavaScript -->
+            </div>
+            <button class="share-build">
+                <i class="fab fa-whatsapp"></i> Share Build
+            </button>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <p>Email: info@smartinfotech.com</p>
+                <p>Phone: +91 9633264513</p>
+                <p>Address: Smart Info Tech, Perinthalmanna</p>
+            </div>
+            <div class="footer-section">
+                <h3>Follow Us</h3>
+                <div class="social-links">
+                    <a href="#" class="social-link instagram">
+                        <i class="fab fa-instagram"></i>
+                        <span>Instagram</span>
+                    </a>
+                    <a href="#" class="social-link whatsapp">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>WhatsApp</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts.js"></script>
+</body>
+</html>

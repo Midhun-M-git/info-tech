@@ -1,0 +1,11 @@
+name: code_crush
+description: A code-themed candy crush app interface
+version: 1.0.0
+
+environment:
+  sdk: '^3.7.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_fonts: ^6.0.0
